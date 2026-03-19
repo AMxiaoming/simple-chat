@@ -168,29 +168,3 @@ npm install -g http-server
 
 
 
-## 赞助
-
-如果你觉得这个项目对你有帮助，并且情况允许的话，可以我小小的支持，总之非常感谢支持～
-
-
-
-<div style="display: flex; gap: 20px;">
-	<div style="text-align: center">
-		<img style="max-width: 40%" src="./docs/wechat.jpg" alt="微信" />
-		<p>WeChat Pay</p>
-	</div>
-	<div style="text-align: center">
-		<img style="max-width: 40%" src="./docs/alipay.jpg" alt="支付宝" />
-		<p>Alipay</p>
-	</div>
-</div>
-
-
-
-
-
-## 联系方式
-
-`WeChat`：`AMING990213`
-
-`QQ`:`1589045865`
